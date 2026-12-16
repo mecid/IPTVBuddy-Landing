@@ -106,6 +106,7 @@ section { padding-block: clamp(64px, 10vw, 120px) 0; }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 40px; padding: 0; list-style: none; counter-reset: s; }
 .steps li { counter-increment: s; }
 .steps li::before { content: counter(s); display: block; margin-bottom: 12px; font: 800 3.5rem/1 var(--round); color: var(--c); }
+.steps + .intro { margin-top: 40px; }
 .steps h3 { font-size: 1.375rem; }
 .steps p { margin-top: 8px; color: var(--muted); }
 
@@ -190,7 +191,7 @@ footer p { max-width: 64em; }
       <div class="guide">
         <div class="row wide-first">
           <div class="channel" style="--c: var(--yellow)">Watch</div>
-          <div class="show"><h3>Your M3U playlist</h3><p>Add any M3U or M3U8 playlist by link. It refreshes every day, so your channel list stays up to date.</p></div>
+          <div class="show"><h3>Your M3U playlist</h3><p>Add an M3U or M3U8 playlist by link. It refreshes every day, so your channel list stays up to date.</p></div>
           <div class="show"><h3>Easy channel switching</h3><p>Move to another channel without leaving the player.</p></div>
         </div>
         <div class="row">
@@ -215,6 +216,7 @@ footer p { max-width: 64em; }
         <li style="--c: var(--teal)"><h3>Add your playlist link</h3><p>Use the M3U link from your provider. You can add a TV guide link too.</p></li>
         <li style="--c: var(--green)"><h3>Pick a channel</h3><p>Your channels appear in their groups, ready to watch.</p></li>
       </ol>
+      <p class="intro">Need more detail? Read <a href="m3u-playlist-apple-tv.html">how to play an M3U playlist on Apple TV</a>.</p>
     </div>
   </section>
 
@@ -233,6 +235,10 @@ footer p { max-width: 64em; }
         <details>
           <summary>How do I get the TV guide?</summary>
           <p>If your playlist links to a guide, IPTVBuddy finds it by itself. Otherwise you can add an EPG link in XMLTV format when you set up your playlist.</p>
+        </details>
+        <details>
+          <summary>Can I sign in with a username and password?</summary>
+          <p>No. IPTVBuddy works with playlist links. If your provider gave you a login, ask them for the M3U link to your account.</p>
         </details>
         <details>
           <summary>Does catch-up TV work on every channel?</summary>
@@ -265,7 +271,7 @@ footer p { max-width: 64em; }
 
 <footer>
   <div class="wrap">
-    <p>Made by <a href="https://swiftwithmajid.com">Majid Jabrayilov</a>. <a href="privacy.html">Privacy Policy</a>. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+    <p>Made by <a href="https://swiftwithmajid.com">Majid Jabrayilov</a>. <a href="m3u-playlist-apple-tv.html">M3U setup guide</a>. <a href="privacy.html">Privacy Policy</a>. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
     <p>The channels in the screenshot are made up for demonstration. Apple TV, tvOS and App Store are trademarks of Apple Inc.</p>
   </div>
 </footer>

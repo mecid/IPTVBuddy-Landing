@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Play an M3U Playlist on Apple TV | IPTVBuddy</title>
+<meta name="description" content="Apple TV can’t open M3U playlists by itself. Here is how to add your M3U or M3U8 link, set up the TV guide, and fix common problems.">
+<link rel="canonical" href="https://iptvbuddy.swiftwithmajid.com/m3u-playlist-apple-tv.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#202022">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="IPTVBuddy">
+<meta property="og:title" content="How to Play an M3U Playlist on Apple TV">
+<meta property="og:description" content="Apple TV can’t open M3U playlists by itself. Here is how to add your M3U or M3U8 link, set up the TV guide, and fix common problems.">
+<meta property="og:url" content="https://iptvbuddy.swiftwithmajid.com/m3u-playlist-apple-tv.html">
+<meta property="og:image" content="https://iptvbuddy.swiftwithmajid.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IPTVBuddy on a TV, showing channels grouped into Movies and News">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Play an M3U Playlist on Apple TV",
+  "description": "Apple TV can’t open M3U playlists by itself. Here is how to add your M3U or M3U8 link, set up the TV guide, and fix common problems.",
+  "image": "https://iptvbuddy.swiftwithmajid.com/assets/og.jpg",
+  "mainEntityOfPage": "https://iptvbuddy.swiftwithmajid.com/m3u-playlist-apple-tv.html",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "author": { "@type": "Person", "name": "Majid Jabrayilov", "url": "https://swiftwithmajid.com" }
+}
+</script>
+<style>
+:root {
+  --ground: #202022;
+  --line: #444448;
+  --text: #f6f6f7;
+  --muted: #c4c4ca;
+  --teal: #63e6e2;
+  --round: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--ground); color: var(--text); font: 400 1.125rem/1.65 var(--body); }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: 8px; }
+.wrap { max-width: 1200px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 64px); }
+header { padding-block: 24px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font: 800 1.25rem var(--round); text-decoration: none; }
+.brand img { display: block; width: 44px; height: 44px; }
+main { padding-top: clamp(32px, 6vw, 72px); }
+main > * { max-width: 42rem; }
+h1, h2 { font-family: var(--round); line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; letter-spacing: -0.03em; }
+h2 { margin-top: 48px; font-size: 1.5rem; font-weight: 700; }
+main p, main ul { margin-top: 14px; color: var(--muted); }
+main .date { margin-top: 16px; font-size: 1rem; }
+main .summary { margin-top: 32px; color: var(--text); font-size: 1.25rem; }
+ul { padding-left: 1.25em; }
+li + li { margin-top: 8px; }
+footer { margin-top: clamp(64px, 10vw, 120px); padding-block: 32px 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+code, pre { font: 0.9em ui-monospace, Menlo, Consolas, monospace; color: var(--text); }
+code { overflow-wrap: anywhere; }
+pre { margin-top: 16px; padding: 20px; border-radius: 16px; background: #2d2d30; overflow-x: auto; line-height: 1.6; }
+main strong { color: var(--text); }
+main ol { margin-top: 14px; padding-left: 1.4em; color: var(--muted); }
+main .shot { display: block; max-width: 60rem; margin-top: 40px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 0 0 1px #515156; }
+.button { display: inline-block; margin-top: 28px; padding: 16px 28px; border-radius: 16px; background: #ffcb05; color: #1b1b1d; font: 700 1.125rem/1.3 var(--round); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap"><a class="brand" href="./"><img src="assets/favicon.png" width="96" height="96" alt="">IPTVBuddy</a></div>
+</header>
+
+<main class="wrap">
+  <h1>How to Play an M3U Playlist on Apple TV</h1>
+  <p class="summary">Apple TV can’t open an M3U playlist by itself. You need a player app and the playlist link from your TV provider. Here is how to set it up with IPTVBuddy, the player we make.</p>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>An Apple TV running tvOS 26 or later.</li>
+    <li>An M3U or M3U8 playlist link from a provider you have the right to use. IPTVBuddy doesn’t include any channels.</li>
+    <li>A TV guide link, only if your playlist doesn’t already include one.</li>
+  </ul>
+
+  <h2>Add your playlist</h2>
+  <ol>
+    <li>Install <a href="https://apps.apple.com/app/id6755817313">IPTVBuddy from the App Store</a> and open it.</li>
+    <li>Select <strong>Playlist URL</strong> and enter your link.</li>
+    <li>If your provider gave you a separate guide link, enter it under <strong>TV guide URL</strong>. Otherwise leave it empty.</li>
+    <li>Select <strong>Save playlist</strong>. Your channels appear in their groups.</li>
+  </ol>
+  <p>Playlist links are long, so don’t type yours with the remote. When the keyboard appears on your TV, a nearby iPhone signed in to the same Apple Account can show a keyboard notification. Open it and paste the link from your phone.</p>
+
+  <picture class="shot">
+    <source type="image/avif" srcset="assets/iptvbuddy-apple-tv-channels-960.avif 960w, assets/iptvbuddy-apple-tv-channels-1920.avif 1920w" sizes="(max-width: 1060px) 92vw, 960px">
+    <img src="assets/iptvbuddy-apple-tv-channels-960.jpg" width="1920" height="1080" loading="lazy" alt="An M3U playlist open in IPTVBuddy on Apple TV, with channels grouped into Movies, News and Sports">
+  </picture>
+
+  <h2>What an M3U playlist looks like</h2>
+  <p>An M3U playlist is a text file. Each channel has a line that describes it, followed by the address of its stream:</p>
+<pre tabindex="0" aria-label="Example M3U playlist"><code>#EXTM3U url-tvg="https://example.com/guide.xml"
+#EXTINF:-1 tvg-id="news1" group-title="News",News One
+https://example.com/news1.m3u8</code></pre>
+  <ul>
+    <li><code>url-tvg</code> links to the TV guide. IPTVBuddy finds it by itself.</li>
+    <li><code>tvg-id</code> identifies the channel and matches it to its guide.</li>
+    <li><code>group-title</code> is the group the channel appears in.</li>
+  </ul>
+
+  <h2>If something doesn’t work</h2>
+  <ul>
+    <li><strong>No channels appear.</strong> Open the link in a browser on your phone or computer. It should show or download a file that starts with <code>#EXTM3U</code>. If it doesn’t, ask your provider for a new link.</li>
+    <li><strong>The TV guide is empty.</strong> The guide must be in XMLTV format, and its channel IDs must match each <code>tvg-id</code> in your playlist.</li>
+    <li><strong>You only have a username and password.</strong> IPTVBuddy works with playlist links, not provider logins. Ask your provider for the M3U link to your account.</li>
+  </ul>
+  <p>To use a different link later, open <strong>Settings</strong> in the app and select <strong>Change playlist</strong>.</p>
+
+  <p><a class="button" href="https://apps.apple.com/app/id6755817313">Download on the App Store</a></p>
+</main>
+
+<footer>
+  <div class="wrap"><p><a href="./">IPTVBuddy home</a>. <a href="privacy.html">Privacy Policy</a>.</p></div>
+</footer>
+
+</body>
+</html>
